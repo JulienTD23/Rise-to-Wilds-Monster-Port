@@ -1,0 +1,877 @@
+{
+ "format": "UserDataExtension/v1",
+ "extensions": [
+  {
+   "target": "GameDesign/Catalog/00_00/Data/EnemyPackageList.user",
+   "patches": [
+    {
+     "app.user_data.EnemyPackageList": {
+      "_DataList": {
+       "op": "append",
+       "key": "_EmID",
+       "items": [
+        {
+         "app.user_data.EnemyPackageList.cData": {
+          "_EmID": "${FIXED_ID}",
+          "_PackagePrefab": {
+           "via.Prefab": {
+            "Standby": false,
+            "Path": "GameDesign/Enemy/_Prefab/Package/${ENUM_CAP}_pkg.pfb"
+           }
+          },
+          "_StageResidentHolderPrefab": {
+           "via.Prefab": {
+            "Standby": false,
+            "Path": "GameDesign/Enemy/_Prefab/StageResident/${ENUM_CAP}_StageResidentHolder.pfb"
+           }
+          },
+          "_Resident": {
+           "app.user_data.EnemyResident": {
+            "$uri": "GameDesign/Enemy/Resident/${ENUM_CAP}_Resident.user"
+           }
+          }
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EnemyIndividualCommonData.user",
+   "patches": [
+    {
+     "app.user_data.EnemyIndividualCommonData": {
+      "_Data._ParamList": {
+       "op": "append",
+       "key": "EnumValue",
+       "items": [
+        {
+         "app.user_data.EnemyIndividualCommonData.cCommonParam": {
+          "EnumValue": "${FIXED_ID}",
+          "_Category": 0,
+          "_CullingLevel": 2,
+          "_ProcessIntervalCategory": 2,
+          "_GroundDetectCategory": 2,
+          "_IsGuardian": false,
+          "_IsElderDragon": false,
+          "_IsChampion": false,
+          "_IsFish": false,
+          "_InstantiatePriority": 3,
+          "_IsSync": true,
+          "_IsMove": true,
+          "_IsEnableGravity": true,
+          "_IsStroll": true,
+          "_IsDieDamage": true,
+          "_IsDetect": true,
+          "_IsDisableCombatCullingDistanceAdjust": false,
+          "_StageBit": {
+           "app.FieldDef.STAGEBit_Serializable": {
+            "_Value": 18446744073709551615
+           }
+          },
+          "_IsNotAddAppearanceStage": false,
+          "_OptionStageCullingLevelInfoInfos": [],
+          "_OptionTagInfos": []
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/StageResident/List/EnemyAppearanceStageData.user",
+   "patches": [
+    {
+     "app.user_data.EnemyAppearanceStageData": {
+      "_DataList[_Stage._Value=1181994624]._EmIDList": {
+       "op": "append",
+       "items": [
+        "${FIXED_ID}"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EmParamBadCondition2.user",
+   "patches": [
+    {
+     "app.user_data.EmParamBadCondition2": {
+      "_BossSettingList": {
+       "op": "append",
+       "key": "_EmId",
+       "items": [
+        {
+         "app.user_data.EmParamBadCondition2.EnemyBadConditionSetting": {
+          "_EmId": "${FIXED_ID}",
+          "ParalyzePriset": {
+           "app.cEmParamGuid_ParalyzePriset": {
+            "Value": "${GUID:g14}"
+           }
+          },
+          "PoisonPriset": {
+           "app.cEmParamGuid_PoisonPriset": {
+            "Value": "${GUID:g15}"
+           }
+          },
+          "SleepPriset": {
+           "app.cEmParamGuid_SleepPriset": {
+            "Value": "${GUID:g16}"
+           }
+          },
+          "StunPriset": {
+           "app.cEmParamGuid_StunPriset": {
+            "Value": "${GUID:g17}"
+           }
+          },
+          "RidePriset": {
+           "app.cEmParamGuid_RidePriset": {
+            "Value": "${RIDE_PRESET}"
+           }
+          },
+          "ParryPriset": {
+           "app.cEmParamGuid_ParryPriset": {
+            "Value": "f76e842d-ced5-4d38-877e-088fc294f7e5"
+           }
+          },
+          "FlashPriset": {
+           "app.cEmParamGuid_FlashPriset": {
+            "Value": "a9ac009c-2c53-4c3a-954e-448603ecb2a4"
+           }
+          },
+          "FlashKingPriset": {
+           "app.cEmParamGuid_FlashPriset": {
+            "Value": "00000000-0000-0000-0000-000000000000"
+           }
+          },
+          "EarPriset": {
+           "app.cEmParamGuid_EarPriset": {
+            "Value": "00000000-0000-0000-0000-000000000000"
+           }
+          },
+          "SandDigPriset": {
+           "app.cEmParamGuid_SandDigPriset": {
+            "Value": "a239e0d9-a3fa-40f1-bcac-91cdda41f9be"
+           }
+          },
+          "BlockPriset": {
+           "app.cEmParamGuid_BlockPriset": {
+            "Value": "8f76c9d7-1fec-4554-b099-c3f718448174"
+           }
+          },
+          "BlastPreset": {
+           "app.cEmParamGuid_BlastPreset": {
+            "Value": "${GUID:g18}"
+           }
+          },
+          "StaminaPreset": {
+           "app.cEmParamGuid_StaminaPreset": {
+            "Value": "ad7fae34-4e51-4b17-ab6a-62e0ab5a00e9"
+           }
+          },
+          "TrapFallPriset": {
+           "app.cEmParamGuid_TrapFallPriset": {
+            "Value": "c2f5e7c5-1157-478e-a2cd-032d343bfb80"
+           }
+          },
+          "TrapParalysePriset": {
+           "app.cEmParamGuid_TrapParalysePriset": {
+            "Value": "753bbc65-fd72-4726-a231-c178c6da0ef4"
+           }
+          },
+          "TrapIvyPriset": {
+           "app.cEmParamGuid_TrapIvyPriset": {
+            "Value": "1bdb59fc-deec-4a0b-8270-2a5242c67946"
+           }
+          },
+          "TrapParalyseAnimalPriset": {
+           "app.cEmParamGuid_TrapParalyseAnimalPriset": {
+            "Value": "678a9d46-7a2a-4aa3-928b-9bed9be1e0e3"
+           }
+          },
+          "TrapParalyseOtomoPriset": {
+           "app.cEmParamGuid_TrapParalyseOtomoPriset": {
+            "Value": "433c6bef-858a-426a-a96d-1b3666afc741"
+           }
+          },
+          "TrapBoundNPCPriset": {
+           "app.cEmParamGuid_TrapBoundNPCPriset": {
+            "Value": "841e6db7-058c-48ea-ba79-4181aae60d82"
+           }
+          },
+          "CapturePriset": {
+           "app.cEmParamGuid_CapturePriset": {
+            "Value": "84b573d0-9059-49c0-af6e-671093cca9d8"
+           }
+          },
+          "ScarPriset": {
+           "app.cEmParamGuid_ScarPriset": {
+            "Value": "46629711-5d5a-489d-bc0e-a6a5c0a1452f"
+           }
+          },
+          "FieldPitfallPreset": {
+           "app.cEmParamGuid_FieldPitfallPreset": {
+            "Value": "00000000-0000-0000-0000-000000000000"
+           }
+          },
+          "SmokeBallPreset": {
+           "app.cEmParamGuid_SmokeBallPreset": {
+            "Value": "04c8932e-e8c0-4c58-b961-0a3968f37cd5"
+           }
+          },
+          "EmLeadPreset": {
+           "app.cEmParamGuid_EmLeadPreset": {
+            "Value": "68951253-4ccc-421c-b0cb-055a759901c5"
+           }
+          },
+          "LightPlantPreset": {
+           "app.cEmParamGuid_LightPlantPreset": {
+            "Value": "01dd7562-3c4e-4dc0-afab-1d293cebb354"
+           }
+          },
+          "SkillStabbingPreset": {
+           "app.cEmParamGuid_SkillStabbingPreset": {
+            "Value": "deefdc08-b428-4dad-b597-db98a5e3b8bc"
+           }
+          },
+          "SkillRyukiPreset": {
+           "app.cEmParamGuid_SkillRyukiPreset": {
+            "Value": "02f15c3e-bf57-43a7-b8f2-f7330e5e52aa"
+           }
+          },
+          "AttrBoostWaterPreset": {
+           "app.cEmParamGuid_AttrBoostWaterPreset": {
+            "Value": "4819881a-c021-4095-96e7-d4e78f8aece1"
+           }
+          },
+          "AttrBoostElecPreset": {
+           "app.cEmParamGuid_AttrBoostElecPreset": {
+            "Value": "e1d4012e-f08e-406a-8f28-2c07a629abcc"
+           }
+          }
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EnemyWeakAttrData.user",
+   "patches": [
+    {
+     "app.user_data.EmParamWeakAttr": {
+      "_Data._ParamList": {
+       "op": "append",
+       "key": "_EnumValue",
+       "items": [
+        {
+         "app.user_data.EmParamWeakAttr.cWeakAttrData": {
+          "_EnumValue": "${FIXED_ID}",
+          "_Fire": "${WEAK_FIRE}",
+          "_Water": "${WEAK_WATER}",
+          "_Ice": "${WEAK_ICE}",
+          "_Elec": "${WEAK_ELEC}",
+          "_Dragon": "${WEAK_DRAGON}"
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Common/Enemy/EnemyData.user",
+   "patches": [
+    {
+     "app.user_data.EnemyData": {
+      "_Values": {
+       "op": "append",
+       "key": "_enemyId",
+       "items": [
+        {
+         "app.user_data.EnemyData.cData": {
+          "_Index": "$index",
+          "_enemyId": "${FIXED_ID}",
+          "_Species": 12,
+          "_JpEnemyName": "${GUID:g02}",
+          "_EnemyName": "${GUID:g01}",
+          "_EnemyExp": "${GUID:g07}",
+          "_EnemyExtraName": "${GUID:g03}",
+          "_EnemyBossExp": "${GUID:g08}",
+          "_EnemyFrenzyName": "${GUID:g06}",
+          "_EnemyLegendaryName": "${GUID:g04}",
+          "_EnemyLegendaryKingName": "${GUID:g05}",
+          "_EnemyFeatures": "${GUID:g09}",
+          "_EnemyTips": "${GUID:g10}",
+          "_FirstCapture": "${GUID:g11}",
+          "_Memo": "${GUID:g12}",
+          "_Grammar": "${GUID:g13}",
+          "_BossIconType": 38,
+          "_ZakoIconType": 0,
+          "_ItemIconType": 0,
+          "_MapIconType": 0,
+          "_AnimalIconType": 0,
+          "_IconColor": 0,
+          "_IsMapDraw": true,
+          "_OtomoPick": false,
+          "_AdvisorPick": false,
+          "_NpcPartnerPick": false,
+          "_CategoryForNPC": 0,
+          "_MapFilteringType": 7,
+          "_GuideTargetType": 0,
+          "_AnimationType": 0,
+          "_FeatureType": 0,
+          "_LegNum": 0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/GUI/GUI060000/EnemyIconTexture/GUIEnemyIconTextureData.user",
+   "patches": [
+    {
+     "app.user_data.GUIEnemyIconTextureData": {
+      "_DataList": {
+       "op": "append",
+       "key": "_ID_Serializable",
+       "items": [
+        {
+         "app.user_data.GUIEnemyIconTextureData.cData": {
+          "_ID_Serializable": "${FIXED_ID}",
+          "_Texture": "gui/ui_texture/tex000000/tex_emicon_00/tex_emicon_${ENUM_LOW}_imlm4.tex"
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "Sound/UserData/50_Music/SoundMusicEmDefineListData.user",
+   "patches": [
+    {
+     "app.snd_user_data.SoundMusicEmDefineListData": {
+      "_MusicEmDefineList": {
+       "op": "append",
+       "key": "_EmId",
+       "items": [
+        {
+         "app.snd_user_data.SoundMusicEmDefine": {
+          "_EmId": "${FIXED_ID}",
+          "_IsUnique": true,
+          "_Priority": 750,
+          "_UniqueStateId": "${MUSIC_STATE}",
+          "_ChaseUniqueStateId": 2376466361,
+          "_DeadStateId": 845091144,
+          "_UniqueParamData": null,
+          "_ChaseInBattleTimeLimit": 25
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EnemyDangerData.user",
+   "patches": [
+    {
+     "app.user_data.EmParamDanger": {
+      "_Data._ParamList": {
+       "op": "append",
+       "key": "_EnumValue",
+       "items": [
+        {
+         "app.user_data.EmParamDanger.cDangerValueData": {
+          "_EnumValue": "${FIXED_ID}",
+          "_Value": 400,
+          "_AddValue": 50,
+          "_MaxValue": 600,
+          "_ShapePreset": "d58c31d7-4a6b-4da0-a10d-275fbaadd350"
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EmCommonSize.user",
+   "patches": [
+    {
+     "app.user_data.EmParamSize": {
+      "_EnemySizeTbl": {
+       "op": "append",
+       "key": "_EmId",
+       "items": [
+        {
+         "app.user_data.EmParamSize.cSizeData": {
+          "_EmId": "${FIXED_ID}",
+          "_CrownSize_Small": 90,
+          "_CrownSize_Big": 115,
+          "_CrownSize_King": 123,
+          "_BaseSize": "${BASE_SIZE}",
+          "_IsDisableRandom": true,
+          "_IsSuperLargeSize": false
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EmParamBadConditionPreset.user",
+   "patches": [
+    {
+     "app.user_data.EmParamBadConditionPreset": {
+      "_Paralyze._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamBadConditionPreset.cParalyze.cPrisetData": {
+          "_DefaultLimit": 300,
+          "_AddLimit": 200,
+          "_AccumulationMax": 1500,
+          "_AccumulationDecreaseValue": 5,
+          "_AccumulationDecreaseValueSec": 10,
+          "_EffectiveType": {
+           "app.EnemyDef.BAD_CONDITION_EFFECTIVE_TYPE_Serializable": {
+            "_Value": -1279992448
+           }
+          },
+          "_DefaultLimitEm": 60,
+          "_AddLimitEm": 150,
+          "_AccumulationMaxEm": 210,
+          "_AccumulationDecreaseValueEm": 5,
+          "_AccumulationDecreaseValueSecEm": 10,
+          "_InstanceGuid": "${GUID:g14}",
+          "_ResistTable": [
+           {
+            "app.user_data.EmParamBadConditionPreset.cResistData": {
+             "_Enable": true,
+             "_Count": 3,
+             "_EffectTime": 10,
+             "_LevelDownTime": 0
+            }
+           },
+           {
+            "app.user_data.EmParamBadConditionPreset.cResistData": {
+             "_Enable": true,
+             "_Count": 2,
+             "_EffectTime": 8,
+             "_LevelDownTime": 600
+            }
+           },
+           {
+            "app.user_data.EmParamBadConditionPreset.cResistData": {
+             "_Enable": true,
+             "_Count": 0,
+             "_EffectTime": 6,
+             "_LevelDownTime": 600
+            }
+           }
+          ],
+          "_ResistTableEm": [
+           {
+            "app.user_data.EmParamBadConditionPreset.cResistData": {
+             "_Enable": true,
+             "_Count": 3,
+             "_EffectTime": 12,
+             "_LevelDownTime": 0
+            }
+           },
+           {
+            "app.user_data.EmParamBadConditionPreset.cResistData": {
+             "_Enable": true,
+             "_Count": 2,
+             "_EffectTime": 10,
+             "_LevelDownTime": 600
+            }
+           },
+           {
+            "app.user_data.EmParamBadConditionPreset.cResistData": {
+             "_Enable": true,
+             "_Count": 0,
+             "_EffectTime": 8,
+             "_LevelDownTime": 600
+            }
+           }
+          ]
+         }
+        }
+       ]
+      },
+      "_Sleep._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamBadConditionPreset.cSleep.cPrisetData": {
+          "_DefaultLimit": 150,
+          "_AddLimit": 100,
+          "_AccumulationMax": 750,
+          "_AccumulationDecreaseValue": 5,
+          "_AccumulationDecreaseValueSec": 10,
+          "_EffectiveType": {
+           "app.EnemyDef.BAD_CONDITION_EFFECTIVE_TYPE_Serializable": {
+            "_Value": -1937674624
+           }
+          },
+          "_DefaultLimitEm": 50,
+          "_AddLimitEm": 125,
+          "_AccumulationMaxEm": 175,
+          "_AccumulationDecreaseValueEm": 5,
+          "_AccumulationDecreaseValueSecEm": 10,
+          "_InstanceGuid": "${GUID:g16}"
+         }
+        }
+       ]
+      },
+      "_Stun._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamBadConditionPreset.cStun.cPrisetData": {
+          "_DefaultLimit": 150,
+          "_AddLimit": 120,
+          "_AccumulationMax": 870,
+          "_AccumulationDecreaseValue": 5,
+          "_AccumulationDecreaseValueSec": 10,
+          "_EffectiveType": {
+           "app.EnemyDef.BAD_CONDITION_EFFECTIVE_TYPE_Serializable": {
+            "_Value": -1279992448
+           }
+          },
+          "_DefaultLimitEm": 180,
+          "_AddLimitEm": 720,
+          "_AccumulationMaxEm": 900,
+          "_AccumulationDecreaseValueEm": 5,
+          "_AccumulationDecreaseValueSecEm": 10,
+          "_InstanceGuid": "${GUID:g17}"
+         }
+        }
+       ]
+      },
+      "_Poison._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamBadConditionPreset.cPoison.cPrisetData": {
+          "_DefaultLimit": 150,
+          "_AddLimit": 100,
+          "_AccumulationMax": 550,
+          "_AccumulationDecreaseValue": 5,
+          "_AccumulationDecreaseValueSec": 10,
+          "_EffectiveType": {
+           "app.EnemyDef.BAD_CONDITION_EFFECTIVE_TYPE_Serializable": {
+            "_Value": -1279992448
+           }
+          },
+          "_DefaultLimitEm": 100,
+          "_AddLimitEm": 250,
+          "_AccumulationMaxEm": 350,
+          "_AccumulationDecreaseValueEm": 5,
+          "_AccumulationDecreaseValueSecEm": 10,
+          "_InstanceGuid": "${GUID:g15}",
+          "_ActiveSec": 20,
+          "_Damage": 10,
+          "_DamageEx": 15,
+          "_IntervalSec": 1,
+          "_ActiveSecEm": 25,
+          "_DamageEm": 10,
+          "_DamageEmEx": 15,
+          "_IntervalSecEm": 0.8
+         }
+        }
+       ]
+      },
+      "_Blast._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamBadConditionPreset.cBlast.cPresetData": {
+          "_DefaultLimit": 70,
+          "_AddLimit": 30,
+          "_AccumulationMax": 670,
+          "_AccumulationDecreaseValue": 5,
+          "_AccumulationDecreaseValueSec": 10,
+          "_EffectiveType": {
+           "app.EnemyDef.BAD_CONDITION_EFFECTIVE_TYPE_Serializable": {
+            "_Value": -1937674624
+           }
+          },
+          "_DefaultLimitEm": 0,
+          "_AddLimitEm": 0,
+          "_AccumulationMaxEm": 0,
+          "_AccumulationDecreaseValueEm": 0,
+          "_AccumulationDecreaseValueSecEm": 0,
+          "_InstanceGuid": "${GUID:g18}",
+          "_Damage": 100,
+          "_DamageEx": 150,
+          "_ReactionDefaultLimit": 100,
+          "_ReactionAddLimit": 75,
+          "_ReactionAccumulationMax": 400,
+          "_DamageEm": 0,
+          "_DamageExEm": 0,
+          "_ReactionDefaultLimitEm": 0,
+          "_ReactionAddLimitEm": 0,
+          "_ReactionAccumulationMaxEm": 0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EmParamSensePreset.user",
+   "patches": [
+    {
+     "app.user_data.EmParamSensePreset": {
+      "_SightBasic._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamSensePreset.cSight.cPrisetData": {
+          "_EnumValue": 0,
+          "Joint": {
+           "ace.cJointHash": {
+            "_Hash": 2977275463
+           }
+          },
+          "DistanceH": 30,
+          "DistanceV": 10,
+          "State": 0,
+          "Angle": 180,
+          "IsAttachJointAngle": false,
+          "OffsetAngle": {
+           "bytes": "0000000000000000000080BF"
+          },
+          "IsAttachJointPosition": true,
+          "OffsetPos": {
+           "bytes": "000000000000000000000000"
+          },
+          "_InstanceGuid": "${GUID:g19}"
+         }
+        },
+        {
+         "app.user_data.EmParamSensePreset.cSight.cPrisetData": {
+          "_EnumValue": 0,
+          "Joint": {
+           "ace.cJointHash": {
+            "_Hash": 2977275463
+           }
+          },
+          "DistanceH": 35,
+          "DistanceV": 15,
+          "State": 1,
+          "Angle": 180,
+          "IsAttachJointAngle": false,
+          "OffsetAngle": {
+           "bytes": "0000000000000000000080BF"
+          },
+          "IsAttachJointPosition": true,
+          "OffsetPos": {
+           "bytes": "000000000000000000000000"
+          },
+          "_InstanceGuid": "${GUID:g20}"
+         }
+        },
+        {
+         "app.user_data.EmParamSensePreset.cSight.cPrisetData": {
+          "_EnumValue": 0,
+          "Joint": {
+           "ace.cJointHash": {
+            "_Hash": 2977275463
+           }
+          },
+          "DistanceH": 40,
+          "DistanceV": 35,
+          "State": 2,
+          "Angle": 300,
+          "IsAttachJointAngle": false,
+          "OffsetAngle": {
+           "bytes": "0000000000000000000080BF"
+          },
+          "IsAttachJointPosition": true,
+          "OffsetPos": {
+           "bytes": "000000000000000000000000"
+          },
+          "_InstanceGuid": "${GUID:g21}"
+         }
+        }
+       ]
+      },
+      "_Sight_ForGm._PresetArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamSensePreset.cSight.cPrisetData": {
+          "_EnumValue": 0,
+          "Joint": {
+           "ace.cJointHash": {
+            "_Hash": 2977275463
+           }
+          },
+          "DistanceH": 20,
+          "DistanceV": 15,
+          "State": 0,
+          "Angle": 180,
+          "IsAttachJointAngle": false,
+          "OffsetAngle": {
+           "bytes": "0000000000000000000080BF"
+          },
+          "IsAttachJointPosition": true,
+          "OffsetPos": {
+           "bytes": "000000000000000000000000"
+          },
+          "_InstanceGuid": "${GUID:g22}"
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Common/Enemy/EnemyRewardDataSetting.user",
+   "patches": [
+    {
+     "app.user_data.EnemyRewardDataSetting": {
+      "_RewardTable": {
+       "op": "append",
+       "key": "$uri",
+       "items": [
+        {
+         "app.user_data.EnemyRewardData": {
+          "$uri": "GameDesign/Common/Enemy/${ENUM}.user"
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EmCommonDifficulty2.user",
+   "patches": [
+    {
+     "app.user_data.EmParamDifficulty2": {
+      "_DifficultyRateArray._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.user_data.EmParamDifficulty2.cDifficultyRate": {
+          "_InstanceGuid": "${GUID:g23}",
+          "_RewardRank": {
+           "app.QuestDef.EM_REWARD_RANK_Serializable": {
+            "_Value": "[914130816]REWARD_RANK_10"
+           }
+          },
+          "_RewardGrade": 5,
+          "_Health": 16.0,
+          "_Attack": 7.2,
+          "_PartsVital": 11.05,
+          "_DamageSlashBlow": 1.0,
+          "_DamageShot": 1.0,
+          "_Poison": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 1.2,
+            "_AddAndMaxLimit": 3.0
+           }
+          },
+          "_Paralyze": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 2.0,
+            "_AddAndMaxLimit": 6.0
+           }
+          },
+          "_Sleep": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 2.0,
+            "_AddAndMaxLimit": 6.0
+           }
+          },
+          "_Stun": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 2.2,
+            "_AddAndMaxLimit": 3.0
+           }
+          },
+          "_Exhaust": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 1.2,
+            "_AddAndMaxLimit": 3.0
+           }
+          },
+          "_Explosion": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 1.2,
+            "_AddAndMaxLimit": 3.0
+           }
+          },
+          "_Ride": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 2.5,
+            "_AddAndMaxLimit": 2.4
+           }
+          },
+          "_SkillStabbing": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 1.0,
+            "_AddAndMaxLimit": 8.05
+           }
+          },
+          "_SkillRyuki": {
+           "app.user_data.EmParamDifficulty2.cBadConditionRate": {
+            "_DefaultLimit": 1.0,
+            "_AddAndMaxLimit": 8.05
+           }
+          },
+          "_ScarNormalAndTear": 8.05,
+          "_ScarRaw": 11.05,
+          "_DyingHpVitalRate": 15.0,
+          "_CaptureHpVitalRate": 2.0,
+          "_MultiTableId": {
+           "app.cEmParamGuid_Difficulty2_MultiRateTbl": {
+            "Value": "dbf9de7e-cb9b-4ede-b4f7-4ae23ad4644c"
+           }
+          },
+          "_IsTutorial": false
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

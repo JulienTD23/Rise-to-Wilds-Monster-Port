@@ -1,0 +1,91 @@
+{
+ "format": "EnemyRegistry.Enemy/v4",
+ "fixedId": "${FIXED_ID}",
+ "enumName": "${ENUM}",
+ "icon": {
+  "texture": "gui/custom/enemyregistry/tiles/${FIXED_ID}.tex"
+ },
+ "messages": [
+  {
+   "key": "EnemyText_NAME_${MSG_KEY}",
+   "guid": "${GUID:g01}",
+   "texts": "${TEXTS:NAME}"
+  },
+  {
+   "key": "EnemyText_JP_NAME_${MSG_KEY}",
+   "guid": "${GUID:g02}",
+   "texts": "${TEXTS:JP_NAME}"
+  },
+  {
+   "key": "EnemyText_EXTRA_NAME_${MSG_KEY}",
+   "guid": "${GUID:g03}",
+   "texts": "${TEXTS:EXTRA_NAME}"
+  },
+  {
+   "key": "EnemyText_LEGENDARY_NAME_${MSG_KEY}",
+   "guid": "${GUID:g04}",
+   "texts": "${TEXTS:LEGENDARY_NAME}"
+  },
+  {
+   "key": "EnemyText_LEGENDARY_KING_NAME_${MSG_KEY}",
+   "guid": "${GUID:g05}",
+   "texts": "${TEXTS:LEGENDARY_KING_NAME}"
+  },
+  {
+   "key": "EnemyText_FRENZY_NAME_${MSG_KEY}",
+   "guid": "${GUID:g06}",
+   "texts": "${TEXTS:FRENZY_NAME}"
+  },
+  {
+   "key": "EnemyText_EXP_${MSG_KEY}",
+   "guid": "${GUID:g07}",
+   "texts": "${TEXTS:EXP}"
+  },
+  {
+   "key": "EnemyText_BOSS_EXP_${MSG_KEY}",
+   "guid": "${GUID:g08}",
+   "texts": "${TEXTS:BOSS_EXP}"
+  },
+  {
+   "key": "EnemyText_FEATURES_${MSG_KEY}",
+   "guid": "${GUID:g09}",
+   "texts": "${TEXTS:FEATURES}"
+  },
+  {
+   "key": "EnemyText_TIPS_${MSG_KEY}",
+   "guid": "${GUID:g10}",
+   "texts": "${TEXTS:TIPS}"
+  },
+  {
+   "key": "EnemyText_FIRST_CAPTURE_${MSG_KEY}",
+   "guid": "${GUID:g11}",
+   "texts": "${TEXTS:FIRST_CAPTURE}"
+  },
+  {
+   "key": "EnemyText_MEMO_${MSG_KEY}",
+   "guid": "${GUID:g12}",
+   "texts": "${TEXTS:MEMO}"
+  },
+  {
+   "key": "EnemyText_GRAMMAR_${MSG_KEY}",
+   "guid": "${GUID:g13}",
+   "texts": {
+    "en": "Fanged Wyvern",
+    "ja": "牙竜種",
+    "zh-Hans": "牙龙种",
+    "zh-Hant": "牙龍種",
+    "fr": "Wyverne à crocs",
+    "it": "Wyvern zannuto",
+    "de": "Reißzahn-Wyvern",
+    "es": "Wyvern de colmillos",
+    "ru": "Клыкастая виверна",
+    "pl": "Wiwerna kłowa",
+    "pt-BR": "Serpe de Presas",
+    "ko": "아룡종",
+    "ar": "تنين مجنح ذو أنياب",
+    "th": "ไวเวิร์นเขี้ยว",
+    "es-419": "Wyvern de colmillos"
+   }
+  }
+ ]
+}

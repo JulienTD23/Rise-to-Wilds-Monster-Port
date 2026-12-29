@@ -1,0 +1,11 @@
+{
+ "endAggregationTime": 4102444800,
+ "endTime": 4102444800,
+ "endViewTime": 4102444800,
+ "isRankingHeldPreviously": false,
+ "questGuid": "${QUEST_ID}000-0000-4000-8000-000000000001",
+ "questId": "${QUEST_ID}",
+ "rewardId": 0,
+ "rewardItems": [],
+ "startTime": 0
+}

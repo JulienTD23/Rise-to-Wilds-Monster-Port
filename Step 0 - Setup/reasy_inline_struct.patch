@@ -1,0 +1,50 @@
+--- out/work/rsz_file.py.orig	2026-11-28 06:27:04.245677039 -0500
++++ gh/REasy/file_handlers/rsz/rsz_file.py	2026-11-28 06:27:54.074049826 -0500
+@@ -1274,6 +1274,23 @@
+         base_mod = getattr(self, "_write_base_mod", 0)
+ 
+         
++        if isinstance(data_obj, StructData) and not field_def.get("array", False) and self.type_registry:
++            # Single value-type field: fields inline, no count (see the parser).
++            struct_info, _ = self.type_registry.find_type_by_name(
++                field_def.get("original_type") or getattr(data_obj, "orig_type", ""))
++            struct_fields = struct_info.get("fields", []) if struct_info else []
++            struct_align = max([int(f.get("align", 1) or 1) for f in struct_fields] or [1])
++            while (len(out) - base_mod) % struct_align:
++                out.extend(b'\x00')
++            vals = data_obj.values[0] if data_obj.values else {}
++            for sub_fd in struct_fields:
++                sub = vals.get(sub_fd["name"]) if isinstance(vals, dict) else None
++                if sub is None:
++                    sub = get_type_class(sub_fd.get("type", "").lower(), sub_fd.get("size", 4), sub_fd.get("native", False),
++                                         sub_fd.get("array", False), sub_fd.get("align", 1), sub_fd.get("original_type", ""),
++                                         sub_fd.get("name", ""))()
++                self._write_field_value(sub_fd, sub, out)
++            return
+         if isinstance(data_obj, StructData):
+             while (len(out) - base_mod) % 4:
+                 out.extend(b'\x00')
+@@ -2457,6 +2474,23 @@
+                             element_class = type(values[0])
+                             data_obj = ArrayData(values, element_class, original_type)
+ 
++                elif rsz_type == StructData and type_registry:
++                    # A single value-type field (e.g. System.Nullable`1<System.Single>): the game stores its
++                    # fields inline, with no count. Templates give it size 0, which used to read 0 bytes.
++                    struct_type_info, _ = type_registry.find_type_by_name(original_type)
++                    struct_fields_def = struct_type_info.get("fields", []) if struct_type_info else []
++                    struct_align = max([int(f.get("align", 1) or 1) for f in struct_fields_def] or [1])
++                    pos = _align(pos, struct_align)
++                    struct_element = {}
++                    saved = self.parsed_elements.get(current_instance_index)
++                    self.parsed_elements[current_instance_index] = struct_element
++                    try:
++                        pos = self.parse_instance_fields(offset=pos, fields_def=struct_fields_def,
++                                                         current_instance_index=current_instance_index)
++                    finally:
++                        self.parsed_elements[current_instance_index] = saved
++                    data_obj = StructData([struct_element], original_type)
++                    data_obj.inline = True
+                 else:  # Non-array field
+                     configure(pos, fsize, field_align, original_type)
+                     data_obj = parser_func(non_array_parser)

@@ -1,0 +1,116 @@
+{
+ "name": "MagnamaloPort",
+ "fixed_id": 900089,
+ "enum": "EM0152_00_1",
+ "message_key": "EM0089_RISE_00_0",
+ "quest_id": 10189,
+ "ude_folder": "30_Magnamalo",
+ "ude_file": "magnamalo",
+ "quest_folder": "MagnamaloPort",
+ "base_size": 1820.89,
+ "weakness": {
+  "fire": false,
+  "water": true,
+  "ice": false,
+  "elec": true,
+  "dragon": false
+ },
+ "music_state": 4117163,
+ "ride_preset": "1892b5b2-2a06-49ae-a3f0-cf4b1cda2e5c",
+ "texts": {
+  "NAME": {
+   "en": "Magnamalo",
+   "ja": "マガイマガド",
+   "zh-Hans": "怨虎龙",
+   "zh-Hant": "怨虎龍",
+   "ko": "마가이마가드"
+  },
+  "JP_NAME": {
+   "en": "Magnamalo",
+   "ja": "マガイマガド",
+   "zh-Hans": "怨虎龙",
+   "zh-Hant": "怨虎龍",
+   "ko": "마가이마가드"
+  },
+  "FRENZY_NAME": {
+   "en": "Magnamalo",
+   "ja": "マガイマガド",
+   "zh-Hans": "怨虎龙",
+   "zh-Hant": "怨虎龍",
+   "ko": "마가이마가드"
+  },
+  "FIRST_CAPTURE": {
+   "en": "Magnamalo",
+   "ja": "マガイマガド",
+   "zh-Hans": "怨虎龙",
+   "zh-Hant": "怨虎龍",
+   "ko": "마가이마가드"
+  },
+  "EXTRA_NAME": {
+   "en": "Wyvern of Malice",
+   "ja": "怨虎竜",
+   "zh-Hans": "怨虎龙",
+   "zh-Hant": "怨虎龍"
+  },
+  "LEGENDARY_NAME": {
+   "en": "Tempered Magnamalo",
+   "ja": "歴戦のマガイマガド",
+   "zh-Hans": "历战怨虎龙",
+   "zh-Hant": "歷戰怨虎龍"
+  },
+  "LEGENDARY_KING_NAME": {
+   "en": "Arch-tempered Magnamalo",
+   "ja": "歴戦王マガイマガド",
+   "zh-Hans": "历战王怨虎龙",
+   "zh-Hant": "歷戰王怨虎龍"
+  },
+  "EXP": {
+   "en": "A fanged wyvern clad in armor-like plates, native\r\nto the lands around Kamura Village. It draws\r\nhellfire gas into its body and ignites it, turning\r\nits blade-like forelimbs and tail into weapons\r\nwreathed in purple flame."
+  },
+  "BOSS_EXP": {
+   "en": "A fanged wyvern that stores combustible gas and\r\nunleashes it as ghostly purple flame. Its\r\narm blades and tail strike with explosive force."
+  },
+  "FEATURES": {
+   "en": "Gas builds up inside its body as it fights. When\r\nit ignites, its forelimbs and tail blaze, and\r\nits attacks leave volatile embers that explode."
+  },
+  "TIPS": {
+   "en": "Its embers burst after a short delay. Watch where\r\nthey land and step clear before they detonate.\r\nBlastblight builds quickly; tend to it early."
+  },
+  "MEMO": {
+   "en": "Feared in Kamura as a stalker of prey, it is said\r\nto wear the remains of its kills like armor."
+  }
+ },
+ "quest": {
+  "title": "Elegy of the Barbarous Beast",
+  "client": "Hunters' Guild",
+  "detail": "The Guild has received reports that a deadly invasive\r\nspecies native to Kamura Village has invaded the\r\nWounded Hollow. A one-on-one cage match with the\r\nWyvern of Malice, Magnamalo, awaits you.\r\nHunter, are you up for the challenge?",
+  "spawn_pos": "(-300,-29,152)"
+ },
+ "guids": {
+  "g01": "4d266cd2-8905-583a-8e5b-c04e49523afa",
+  "g02": "672acb2a-2b71-58eb-917f-ab52238b1296",
+  "g03": "6d46c0ac-a697-52fd-b640-f7075673d8e6",
+  "g04": "dc5ad590-8dc9-5f17-9e79-646ffa4bfb3e",
+  "g05": "7de9c768-ee04-5a40-b1bf-ce2632a5a4dd",
+  "g06": "919a0431-fe14-5ecf-9272-230b3f2e6429",
+  "g07": "f79d085d-033a-5144-8ef4-7049d99d95f7",
+  "g08": "1fa0559e-80de-5a02-98ad-93a1ab469828",
+  "g09": "6ca29ad6-170f-5688-821b-b83f8fdde6a4",
+  "g10": "8927b9c5-9ae4-5db6-a58d-5284eaa3a793",
+  "g11": "7a7ed803-52c1-52c7-9cb8-39e9b0f72d0d",
+  "g12": "5298347b-bc89-58f2-bd01-4e9581913e08",
+  "g13": "9b897950-50db-55e2-8cdb-130322ffb84b",
+  "g14": "2f830d5a-792b-51d6-9d78-b6b6163ec089",
+  "g15": "c8e04200-3749-5a89-9151-5abeb2a14b88",
+  "g16": "47867b2b-26b1-5d52-9f0b-28d16276b549",
+  "g17": "a331ec9a-8019-5986-97c2-dcb629444396",
+  "g18": "8e3a7742-acbf-52ae-ba55-3cbe29d1801d",
+  "g19": "184e23b5-11c1-5dcd-8bce-43e81e4d77cb",
+  "g20": "78887786-20fe-56a3-a0ba-6081b7e44c1e",
+  "g21": "48f0a2a7-1c35-5f7c-94d8-b165ea65c64d",
+  "g22": "c1233428-997c-5226-bd6c-7ab17a15b911",
+  "g23": "dfdb8e94-3d5a-5504-bb4c-01e041287a3b",
+  "g24": "f11e2738-6fa0-57ca-b9bb-4b4d9820eb1c",
+  "g25": "b8ec9700-cc93-5716-b5cd-2099a2dc5489"
+ }
+}

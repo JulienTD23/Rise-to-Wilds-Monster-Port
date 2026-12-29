@@ -1,0 +1,794 @@
+{
+ "_ArenaDataList": null,
+ "_BossZakoDataList": {
+  "_AnimalLayoutID": {
+   "_ID": "00000000-0000-0000-0000-000000000000",
+   "_Resource": null
+  },
+  "_FieldID": {
+   "_Name": "st401_闘技場",
+   "_Value": 1181994624
+  },
+  "_MainTargetDataList": [
+   {
+    "_AdvancedSettings": {
+     "_IsDeepSleepCreate": false
+    },
+    "_AreaNo": 1,
+    "_DifficultyAdjustRange": 0,
+    "_DifficultyRankId": {
+     "Name": "★10-5 / Health 16",
+     "Value": "${GUID:g23}"
+    },
+    "_EmID": "${FIXED_ID}",
+    "_EventTargetID": "INVALID",
+    "_FixedSize": 100,
+    "_GroupID": 0,
+    "_InitPos": "${SPAWN_POS}",
+    "_IsUseRandomSize": false,
+    "_LayoutKeepID": -1,
+    "_LegendaryID": "NONE",
+    "_OptionTag": {
+     "Value": 0
+    },
+    "_RandomSizeTblId": {
+     "Name": "",
+     "Value": "00000000-0000-0000-0000-000000000000"
+    },
+    "_RoleID": "NORMAL",
+    "_RouteID": {
+     "Name": "",
+     "_Value": "00000000-0000-0000-0000-000000000000"
+    },
+    "_SetAreaNo": 255,
+    "_StoryTargetID": 101
+   }
+  ],
+  "_SubBossLayoutID": {
+   "_ID": "00000000-0000-0000-0000-000000000000",
+   "_Resource": null
+  },
+  "_ZakoLayoutID": {
+   "_ID": "00000000-0000-0000-0000-000000000000",
+   "_Resource": null
+  },
+  "_ZakoLayoutTag": {
+   "_FieldID": {
+    "_Name": "st401_闘技場",
+    "_Value": 1181994624
+   },
+   "_IsIntentionallyBlank": false,
+   "_Value": 0
+  }
+ },
+ "_DataList": {
+  "_AddPoint": 426,
+  "_ArenaFenceCloseTime": 60,
+  "_ArenaFenceInitWaitTime": 60,
+  "_ArenaFenceReuseableTime": 120,
+  "_ArenaFenceStatus": "OPEN",
+  "_ArenaPillarStatus": "USE",
+  "_BattleBGM": 0,
+  "_BossRushParams": [],
+  "_BossRushParams=": null,
+  "_ClearBGM": 0,
+  "_ClearCondition": {
+   "_TargetInfoArray": [
+    {
+     "_ConditionalMoveData": {
+      "_DestArray": [],
+      "_IsUse": false,
+      "_RevertOnCompleted": false,
+      "_StartAfterFirstCondition": false
+     },
+     "_EmTargetID": 101,
+     "_LegendaryID": "NONE",
+     "_RoleID": "NORMAL",
+     "_ShowTargetGuide": true,
+     "_TargetIDValue": "${FIXED_ID}",
+     "_TargetValue": 1
+    }
+   ],
+   "_TargetType": 2
+  },
+  "_EnableGuestNpc": false,
+  "_ExOverrideID": 0,
+  "_HRPoint": 1700,
+  "_IconType": {
+   "_Name": "通常アイコン:ターゲットに基づいてアイコンを出す",
+   "_Value": 1927315328
+  },
+  "_Index": 0,
+  "_IsOverrideArenaFenceParam": false,
+  "_IsOverrideArenaPillarParam": false,
+  "_IsSettingSupply": false,
+  "_MissionId": {
+   "_Name": "${QUEST_TITLE}",
+   "_Value": "${QUEST_ID}"
+  },
+  "_OrderCondition": {
+   "_MaxPlayerNum": 4,
+   "_OrderHR": 31,
+   "_OrderMR": 0,
+   "_PremiseMission": {
+    "_Name": "無効値",
+    "_Value": 0
+   }
+  },
+  "_PartnerNpc": {
+   "_Name": "無効値",
+   "_Value": 4
+  },
+  "_QuestAttribute": 0,
+  "_QuestLife": 3,
+  "_QuestLv": 10,
+  "_QuestMsg": {
+   "_ClearConditionMsg": {
+    "_IsAuto": true,
+    "_MsgID": "00000000-0000-0000-0000-000000000000"
+   },
+   "_ClientNameMsg": "${QUEST_ID}000-0000-4000-8000-000000000101",
+   "_DetailMsg": "${QUEST_ID}000-0000-4000-8000-000000000102",
+   "_FailConditionMsg": {
+    "_IsAuto": true,
+    "_MsgIDs": [
+     "00000000-0000-0000-0000-000000000000",
+     "00000000-0000-0000-0000-000000000000"
+    ]
+   },
+   "_FailConditionMsg_Other": "${QUEST_ID}000-0000-4000-8000-000000000103",
+   "_OrderConditionMsg": {
+    "_IsAuto": true,
+    "_MsgIDs": [
+     "00000000-0000-0000-0000-000000000000",
+     "00000000-0000-0000-0000-000000000000"
+    ]
+   },
+   "_OrderConditionMsg_Other": "${QUEST_ID}000-0000-4000-8000-000000000104",
+   "_OrderConditionMsg_StProgress": "${QUEST_ID}000-0000-4000-8000-000000000105",
+   "_TitleMsg": "${QUEST_ID}000-0000-4000-8000-000000000100"
+  },
+  "_QuestType": 1,
+  "_RemMoney": 24120,
+  "_Stage": {
+   "_Name": "st401_闘技場",
+   "_Value": 1181994624
+  },
+  "_SubBossInfoArray": [],
+  "_SubBossInfoArray=": null,
+  "_SupplyID": {
+   "_Name": "無効値",
+   "_Value": 1966686080
+  },
+  "_TimeLimit": 50,
+  "_Version": 4
+ },
+ "_IsRecommended": false,
+ "_MessageAssetList": [
+  {
+   "Language": 2,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 7,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 11,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 12,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 21,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 1,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 3,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 4,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 5,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 26,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 6,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 32,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 0,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 10,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  },
+  {
+   "Language": 13,
+   "MessageData": [
+    {
+     "Name": "Mission${QUEST_ID}_000",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_001",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_100",
+     "Text": "${QUEST_TITLE}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_101",
+     "Text": "${QUEST_CLIENT}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_102",
+     "Text": "${QUEST_DETAIL}"
+    },
+    {
+     "Name": "Mission${QUEST_ID}_122",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_123",
+     "Text": ""
+    },
+    {
+     "Name": "Mission${QUEST_ID}_132",
+     "Text": ""
+    }
+   ]
+  }
+ ],
+ "_StreamQuestData": {
+  "_EmSetData": {
+   "_EmSet_AnimalTag": {
+    "_FieldID": {
+     "_Name": "st401_闘技場",
+     "_Value": 1181994624
+    },
+    "_Value": 1
+   },
+   "_EmSet_BossZako": null,
+   "_Stage": {
+    "_Name": "st401_闘技場",
+    "_Value": 1181994624
+   }
+  },
+  "_IsFixWorldTime": false,
+  "_IsFixWorldTimeQuest": true,
+  "_IsSetWorldTime": false,
+  "_IsSetWorldTimeQuest": true,
+  "_IsStopTimeTiming": false,
+  "_IsStopTimeTimingQuest": false,
+  "_MissionTypeSerial": {
+   "_Name": "配信イベントクエスト",
+   "_Value": 1025928384
+  },
+  "_SetEnvironmentDataList": [
+   {
+    "_EnvTimeRate": 0,
+    "_EnvType": {
+     "_Name": "荒廃期",
+     "_Value": 1961958400
+    },
+    "_ForcastDatas": [],
+    "_IsFixEnv": false,
+    "_IsTransitionEnv": false,
+    "_StageType": {
+     "_Name": "st401_闘技場",
+     "_Value": 1181994624
+    },
+    "_StopTiming_EnvType": {
+     "_Name": "無効値",
+     "_Value": 2110947200
+    }
+   }
+  ],
+  "_SetLGuideMsgData": {
+   "IsSubOrder": false,
+   "SetMsgID": "00000000-0000-0000-0000-000000000000",
+   "gaugeSpritNum": 0,
+   "isCanSkip": false,
+   "isGauge": false
+  },
+  "_SetMoonData": {
+   "_IsSetMoon": false,
+   "_MoonOptionsVariationIndex": 0,
+   "_MoonSetting": {
+    "_Name": "無効値",
+    "_Value": -770399616
+   },
+   "_MoonTextureVariationIndex": 0
+  },
+  "_StopTimeTimingHour": 0,
+  "_StopTimeTimingHourQuest": 0,
+  "_StopTimeTimingMinute": 0,
+  "_StopTimeTimingMinuteQuest": 0,
+  "_WorldTimeHour": 0,
+  "_WorldTimeHourQuest": 0,
+  "_WorldTimeMinute": 0,
+  "_WorldTimeMinuteQuest": 0
+ }
+}

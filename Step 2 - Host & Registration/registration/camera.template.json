@@ -1,0 +1,692 @@
+{
+ "format": "UserDataExtension/v1",
+ "extensions": [
+  {
+   "target": "GameDesign/Enemy/CommonData/Data/EmCameraParamPackList.user",
+   "patches": [
+    {
+     "app.user_data.EmCameraParamPackList": {
+      "_Data._DataArray": {
+       "op": "append",
+       "key": "_InstanceGuid",
+       "items": [
+        {
+         "app.cEmCameraParamPack": {
+          "_InstanceGuid": "${GUID:g24}",
+          "_CombatOffsetParam": {
+           "app.mcCam_OfsCombat.cSetting": {
+            "_Patterns": [
+             {
+              "app.mcCam_OfsCombat.cSetting.cPattern": {
+               "OffsetMin": {
+                "bytes": "00000000000000000000803F"
+               },
+               "OffsetMax": {
+                "bytes": "000000000000403F66662640"
+               },
+               "OffsetScaleMax": {
+                "bytes": "000000006666863F66668640"
+               },
+               "LinearRange": {
+                "via.Float2": {
+                 "x": 20,
+                 "y": 5
+                }
+               }
+              }
+             }
+            ],
+            "StartDistance": 30,
+            "FinishDistance": 50,
+            "_Insides": [],
+            "InsideOffset": {
+             "bytes": "00000000000000000000C03F"
+            },
+            "_InsidePatterns": []
+           }
+          },
+          "_TargetAttachParam": {
+           "app.cCameraTargetAttachParam": {
+            "DetailTargetThreshold": 12,
+            "IsOverrideDefaultPitch": false,
+            "DefaultPitchDegree": 0,
+            "_Patterns": [
+             {
+              "app.cCameraTargetAttachParam.cPattern": {
+               "_Points": [
+                {
+                 "app.cCameraTargetAttachParam.cPoint": {
+                  "_JointHash": 4190776307,
+                  "IsUseNullRot": true,
+                  "Offset": {
+                   "bytes": "000000000000000000000000"
+                  }
+                 }
+                },
+                {
+                 "app.cCameraTargetAttachParam.cPoint": {
+                  "_JointHash": 935285574,
+                  "IsUseNullRot": true,
+                  "Offset": {
+                   "bytes": "00000000000000BF00000000"
+                  }
+                 }
+                }
+               ]
+              }
+             }
+            ]
+           }
+          },
+          "_BattleRideParam": {
+           "app.cCameraBattleRideTarget": {
+            "AttachPoint": {
+             "app.cCameraBattleRideTarget.cPoint": {
+              "_JointHash": 0,
+              "AttachOffset": {
+               "bytes": "000000000000000000000000"
+              }
+             }
+            },
+            "InFramePoint": [
+             {
+              "app.cCameraBattleRideTarget.cPoint": {
+               "_JointHash": 935285574,
+               "AttachOffset": {
+                "bytes": "000000000000004000000000"
+               }
+              }
+             }
+            ],
+            "OffsetZ": {
+             "via.Range": {
+              "s": 9,
+              "r": 4
+             }
+            },
+            "AttachRate": 0.1,
+            "RideParts": [
+             {
+              "app.cCameraBattleRideTarget.cRidePart": {
+               "_NearDistance": 7,
+               "_PartType": {
+                "app.CameraDef.RIDE_PARTS_TYPE_Serializable": {
+                 "_Value": -2088425472
+                }
+               },
+               "_CanFinishFront": true,
+               "_FinishPitchFront": -5,
+               "_CanFinishBack": false,
+               "_FinishPitchBack": 0,
+               "_FinishYaw": 0,
+               "_FinishDistance": 0
+              }
+             },
+             {
+              "app.cCameraBattleRideTarget.cRidePart": {
+               "_NearDistance": 7,
+               "_PartType": {
+                "app.CameraDef.RIDE_PARTS_TYPE_Serializable": {
+                 "_Value": 369775008
+                }
+               },
+               "_CanFinishFront": false,
+               "_FinishPitchFront": 0,
+               "_CanFinishBack": true,
+               "_FinishPitchBack": -5,
+               "_FinishYaw": 0,
+               "_FinishDistance": 0
+              }
+             }
+            ]
+           }
+          },
+          "_LockonParam": {
+           "app.mcCam_Lockon.cTargetParam": {
+            "_PaddingDeg": {
+             "via.vec2": {
+              "x": 3,
+              "y": 0
+             }
+            },
+            "_Patterns": [
+             {
+              "app.mcCam_Lockon.cTargetParam.cPattern": {
+               "_Points": [
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 4175418299,
+                  "_Offset": {
+                   "bytes": "000000000000000000000000"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 935285574,
+                  "_Offset": {
+                   "bytes": "00000000000000000000003F"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": true,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 4190776307,
+                  "_Offset": {
+                   "bytes": "000000000000C03F0000C03F"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 2469354973,
+                  "_Offset": {
+                   "bytes": "0000000000000000000040C0"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 909163982,
+                  "_Offset": {
+                   "bytes": "000000000000000000000000"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 3742293973,
+                  "_Offset": {
+                   "bytes": "000000000000000000000000"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                }
+               ],
+               "_IsIncludeUnder": true
+              }
+             }
+            ]
+           }
+          },
+          "_HuntParam": {
+           "app.CameraSubAction.cHuntComplete.cCutSetting": {
+            "_PlayGuid": "4bcede56-5fd9-45c9-9c0a-5598df639778",
+            "_Type": {
+             "app.CameraDef.HUNT_TYPE_Serializable": {
+              "_Value": 2060188672
+             }
+            }
+           }
+          },
+          "_DiscoveryParam": {
+           "app.mcCam_Discovery.cEnemySetting": {
+            "_Type": {
+             "app.CameraDef.DISCOVERY_TYPE_Serializable": {
+              "_Value": 1646393856
+             }
+            },
+            "_LookatJoint": {
+             "ace.cJointHash": {
+              "_Hash": 0
+             }
+            },
+            "_LookatBlendRate": 0.85,
+            "_EndLookatJoint": {
+             "ace.cJointHash": {
+              "_Hash": 0
+             }
+            },
+            "_EndLookatBlendRate": 0.76
+           }
+          },
+          "_BindParam": {
+           "app.cCameraBattleBindTarget": {
+            "_Targets": [],
+            "_BindStartRot": {
+             "via.vec2": {
+              "x": 0,
+              "y": 0
+             }
+            },
+            "_BindingAttachParam": {
+             "bytes": "000000000000000000000000"
+            },
+            "_CanOperateRot": false,
+            "_CamAttachGuid": "00000000-0000-0000-0000-000000000000",
+            "_AfterImpactGuid": "00000000-0000-0000-0000-000000000000"
+           }
+          },
+          "_ActionParam": {
+           "app.EmActionCameraParam": {
+            "_MotionList": null,
+            "_IsLegacyBindMode": false,
+            "_BindStart": {
+             "app.cPlayerActionCameraParam.cMotFade": {
+              "_InTime": 0,
+              "_InEase": 6,
+              "_OutTime": 0,
+              "_OutEase": 6,
+              "_InFrame": 0,
+              "_OutFrame": -1,
+              "_FadeType": 1,
+              "_IsOutBindRot": true,
+              "_IsOutFadeRot": false,
+              "_ConstJoint": {
+               "ace.cJointHash": {
+                "_Hash": 0
+               }
+              }
+             }
+            },
+            "_Bind": {
+             "app.cPlayerActionCameraParam.cMotFade": {
+              "_InTime": 0,
+              "_InEase": 6,
+              "_OutTime": 0,
+              "_OutEase": 6,
+              "_InFrame": 0,
+              "_OutFrame": -1,
+              "_FadeType": 1,
+              "_IsOutBindRot": true,
+              "_IsOutFadeRot": false,
+              "_ConstJoint": {
+               "ace.cJointHash": {
+                "_Hash": 0
+               }
+              }
+             }
+            },
+            "_BindFinish": {
+             "app.cPlayerActionCameraParam.cMotFade": {
+              "_InTime": 0,
+              "_InEase": 6,
+              "_OutTime": 0,
+              "_OutEase": 6,
+              "_InFrame": 0,
+              "_OutFrame": -1,
+              "_FadeType": 1,
+              "_IsOutBindRot": true,
+              "_IsOutFadeRot": false,
+              "_ConstJoint": {
+               "ace.cJointHash": {
+                "_Hash": 0
+               }
+              }
+             }
+            }
+           }
+          },
+          "_WpActionParam": {
+           "app.EmWeaponCameraParam": {
+            "_GuardBlockType": {
+             "app.CameraDef.GUARD_BLOCK_TYPE_Serializable": {
+              "_Value": 1090499968
+             }
+            },
+            "_Wp01ConstType": 1
+           }
+          }
+         }
+        },
+        {
+         "app.cEmCameraParamPack": {
+          "_InstanceGuid": "${GUID:g25}",
+          "_CombatOffsetParam": {
+           "app.mcCam_OfsCombat.cSetting": {
+            "_Patterns": [
+             {
+              "app.mcCam_OfsCombat.cSetting.cPattern": {
+               "OffsetMin": {
+                "bytes": "00000000000000000000803F"
+               },
+               "OffsetMax": {
+                "bytes": "000000000000403F66662640"
+               },
+               "OffsetScaleMax": {
+                "bytes": "000000006666863F66668640"
+               },
+               "LinearRange": {
+                "via.Float2": {
+                 "x": 20,
+                 "y": 5
+                }
+               }
+              }
+             }
+            ],
+            "StartDistance": 30,
+            "FinishDistance": 50,
+            "_Insides": [],
+            "InsideOffset": {
+             "bytes": "00000000000000000000C03F"
+            },
+            "_InsidePatterns": []
+           }
+          },
+          "_TargetAttachParam": {
+           "app.cCameraTargetAttachParam": {
+            "DetailTargetThreshold": 12,
+            "IsOverrideDefaultPitch": false,
+            "DefaultPitchDegree": 0,
+            "_Patterns": [
+             {
+              "app.cCameraTargetAttachParam.cPattern": {
+               "_Points": [
+                {
+                 "app.cCameraTargetAttachParam.cPoint": {
+                  "_JointHash": 4190776307,
+                  "IsUseNullRot": true,
+                  "Offset": {
+                   "bytes": "000000000000000000000000"
+                  }
+                 }
+                },
+                {
+                 "app.cCameraTargetAttachParam.cPoint": {
+                  "_JointHash": 935285574,
+                  "IsUseNullRot": true,
+                  "Offset": {
+                   "bytes": "00000000000000BF00000000"
+                  }
+                 }
+                }
+               ]
+              }
+             }
+            ]
+           }
+          },
+          "_BattleRideParam": {
+           "app.cCameraBattleRideTarget": {
+            "AttachPoint": {
+             "app.cCameraBattleRideTarget.cPoint": {
+              "_JointHash": 0,
+              "AttachOffset": {
+               "bytes": "000000000000000000000000"
+              }
+             }
+            },
+            "InFramePoint": [
+             {
+              "app.cCameraBattleRideTarget.cPoint": {
+               "_JointHash": 935285574,
+               "AttachOffset": {
+                "bytes": "000000000000004000000000"
+               }
+              }
+             }
+            ],
+            "OffsetZ": {
+             "via.Range": {
+              "s": 9,
+              "r": 4
+             }
+            },
+            "AttachRate": 0.1,
+            "RideParts": [
+             {
+              "app.cCameraBattleRideTarget.cRidePart": {
+               "_NearDistance": 7,
+               "_PartType": {
+                "app.CameraDef.RIDE_PARTS_TYPE_Serializable": {
+                 "_Value": -2088425472
+                }
+               },
+               "_CanFinishFront": true,
+               "_FinishPitchFront": -5,
+               "_CanFinishBack": false,
+               "_FinishPitchBack": 0,
+               "_FinishYaw": 0,
+               "_FinishDistance": 0
+              }
+             },
+             {
+              "app.cCameraBattleRideTarget.cRidePart": {
+               "_NearDistance": 7,
+               "_PartType": {
+                "app.CameraDef.RIDE_PARTS_TYPE_Serializable": {
+                 "_Value": 369775008
+                }
+               },
+               "_CanFinishFront": false,
+               "_FinishPitchFront": 0,
+               "_CanFinishBack": true,
+               "_FinishPitchBack": -5,
+               "_FinishYaw": 0,
+               "_FinishDistance": 0
+              }
+             }
+            ]
+           }
+          },
+          "_LockonParam": {
+           "app.mcCam_Lockon.cTargetParam": {
+            "_PaddingDeg": {
+             "via.vec2": {
+              "x": 3,
+              "y": 0
+             }
+            },
+            "_Patterns": [
+             {
+              "app.mcCam_Lockon.cTargetParam.cPattern": {
+               "_Points": [
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 4175418299,
+                  "_Offset": {
+                   "bytes": "000000000000000000000000"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 935285574,
+                  "_Offset": {
+                   "bytes": "00000000000000000000003F"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": true,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 4190776307,
+                  "_Offset": {
+                   "bytes": "000000000000C03F0000C03F"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 2469354973,
+                  "_Offset": {
+                   "bytes": "0000000000000000000040C0"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 909163982,
+                  "_Offset": {
+                   "bytes": "000000000000000000000000"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                },
+                {
+                 "app.mcCam_Lockon.cTargetParam.cPoint": {
+                  "_JointHash": 3742293973,
+                  "_Offset": {
+                   "bytes": "000000000000000000000000"
+                  },
+                  "_ConnectIndex": 0,
+                  "_IsCore": false,
+                  "_IsUseNullRot": false
+                 }
+                }
+               ],
+               "_IsIncludeUnder": true
+              }
+             }
+            ]
+           }
+          },
+          "_HuntParam": {
+           "app.CameraSubAction.cHuntComplete.cCutSetting": {
+            "_PlayGuid": "4bcede56-5fd9-45c9-9c0a-5598df639778",
+            "_Type": {
+             "app.CameraDef.HUNT_TYPE_Serializable": {
+              "_Value": 2060188672
+             }
+            }
+           }
+          },
+          "_DiscoveryParam": {
+           "app.mcCam_Discovery.cEnemySetting": {
+            "_Type": {
+             "app.CameraDef.DISCOVERY_TYPE_Serializable": {
+              "_Value": 1646393856
+             }
+            },
+            "_LookatJoint": {
+             "ace.cJointHash": {
+              "_Hash": 0
+             }
+            },
+            "_LookatBlendRate": 0.85,
+            "_EndLookatJoint": {
+             "ace.cJointHash": {
+              "_Hash": 0
+             }
+            },
+            "_EndLookatBlendRate": 0.76
+           }
+          },
+          "_BindParam": {
+           "app.cCameraBattleBindTarget": {
+            "_Targets": [],
+            "_BindStartRot": {
+             "via.vec2": {
+              "x": 0,
+              "y": 0
+             }
+            },
+            "_BindingAttachParam": {
+             "bytes": "000000000000000000000000"
+            },
+            "_CanOperateRot": false,
+            "_CamAttachGuid": "00000000-0000-0000-0000-000000000000",
+            "_AfterImpactGuid": "00000000-0000-0000-0000-000000000000"
+           }
+          },
+          "_ActionParam": {
+           "app.EmActionCameraParam": {
+            "_MotionList": null,
+            "_IsLegacyBindMode": false,
+            "_BindStart": {
+             "app.cPlayerActionCameraParam.cMotFade": {
+              "_InTime": 0,
+              "_InEase": 6,
+              "_OutTime": 0,
+              "_OutEase": 6,
+              "_InFrame": 0,
+              "_OutFrame": -1,
+              "_FadeType": 1,
+              "_IsOutBindRot": true,
+              "_IsOutFadeRot": false,
+              "_ConstJoint": {
+               "ace.cJointHash": {
+                "_Hash": 0
+               }
+              }
+             }
+            },
+            "_Bind": {
+             "app.cPlayerActionCameraParam.cMotFade": {
+              "_InTime": 0,
+              "_InEase": 6,
+              "_OutTime": 0,
+              "_OutEase": 6,
+              "_InFrame": 0,
+              "_OutFrame": -1,
+              "_FadeType": 1,
+              "_IsOutBindRot": true,
+              "_IsOutFadeRot": false,
+              "_ConstJoint": {
+               "ace.cJointHash": {
+                "_Hash": 0
+               }
+              }
+             }
+            },
+            "_BindFinish": {
+             "app.cPlayerActionCameraParam.cMotFade": {
+              "_InTime": 0,
+              "_InEase": 6,
+              "_OutTime": 0,
+              "_OutEase": 6,
+              "_InFrame": 0,
+              "_OutFrame": -1,
+              "_FadeType": 1,
+              "_IsOutBindRot": true,
+              "_IsOutFadeRot": false,
+              "_ConstJoint": {
+               "ace.cJointHash": {
+                "_Hash": 0
+               }
+              }
+             }
+            }
+           }
+          },
+          "_WpActionParam": {
+           "app.EmWeaponCameraParam": {
+            "_GuardBlockType": {
+             "app.CameraDef.GUARD_BLOCK_TYPE_Serializable": {
+              "_Value": 1090499968
+             }
+            },
+            "_Wp01ConstType": 1
+           }
+          }
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+*.3 binary
+*.18 binary
+*.38 binary
+*.x64 binary
+*.X64 binary
+*.gz binary
+*.patch -text
